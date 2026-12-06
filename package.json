@@ -24,6 +24,6 @@
     "moz": true
   },
   "devDependencies": {
-    "eslint": "^8.39.0"
+    "eslint": "^10.16.0"
   }
 }
